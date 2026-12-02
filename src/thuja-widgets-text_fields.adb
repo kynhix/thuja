@@ -65,7 +65,7 @@ package body Thuja.Widgets.Text_Fields is
 
                when Key_K =>
                   if E.Mods.Ctrl then
-                     Delete (S.Text, From => S.Cursor, Through => Length (S.Text));
+                     Delete (S.Text, From => S.Cursor + 1, Through => Length (S.Text));
                   end if;
 
                when Key_U =>
