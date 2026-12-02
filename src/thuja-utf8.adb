@@ -67,7 +67,7 @@ package body Thuja.UTF8 with SPARK_Mode is
       end if;
 
       for K in 1 .. Need - 1 loop
-         pragma Loop_Invariant (K in 1..3);
+         pragma Loop_Invariant (K in 1 .. 3);
          pragma Loop_Invariant (Code < (case K is
             when 1 => 2 ** 5,
             when 2 => 2 ** 11,
